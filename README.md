@@ -2,11 +2,11 @@ Data Analytics Project
 Overview
 
 This project demonstrates the end-to-end data analytics workflow — from loading and cleaning data to exploratory analysis, SQL querying, visualization, and reporting.
-The goal is to uncover insights from a real-world dataset and communicate findings through an interactive Power BI dashboard and a Gamma presentation.
+The goal is to uncover insights from a real-world dataset and communicate findings through an interactive Power BI dashboard.
 
 Dataset
 
-Source: Publicly available dataset or company-provided data (replace with your source).
+Source: Publicly available dataset
 
 Format: CSV / Excel / SQL Table
 
@@ -20,7 +20,7 @@ Python: Data cleaning, preprocessing, and EDA
 
 Libraries: Pandas, NumPy, Matplotlib, Seaborn
 
-SQL: PostgreSQL / MySQL / SQL Server for querying
+SQL: MySQL Server for querying
 
 Power BI: Data visualization and dashboard creation
 
@@ -52,8 +52,6 @@ Customer Segments
 
 Performance KPIs
 
-(Include a screenshot or link to the dashboard if available)
-
 Results & Insights
 
 Identified key factors influencing performance.
@@ -62,21 +60,7 @@ Highlighted top-performing categories and regions.
 
 Recommended actionable insights for optimization.
 
-How to Run
 
-Clone this repository:
-
-git clone https://github.com/username/data-analytics-project.git
-
-
-Install required packages:
-
-pip install -r requirements.txt
-
-
-Open the notebook:
-
-jupyter notebook data_analysis.ipynb
 
 
 Run SQL scripts from the sql_queries folder using your preferred SQL environment.
